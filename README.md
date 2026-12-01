@@ -33,13 +33,10 @@ Japanese / Korean
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Sodanen-Public"><img src="./readme-assets/sodanen-public-tile-v2-c8064c02be0a647b.svg" alt="Sodanen-Public organization — public and private repository counts" width="100%" /></a>
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Sodanen-Private-Development"><img src="./readme-assets/sodanen-private-development-tile-v2-947504146eb52e01.svg" alt="Sodanen-Private-Development organization — public and private repository counts" width="100%" /></a>
     </td>
-    <td width="34%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Sodanen-Archive"><img src="./readme-assets/sodanen-archive-tile-v2-64629b1dd5b095d6.svg" alt="Sodanen-Archive organization — public and private repository counts" width="100%" /></a>
     </td>
   </tr>
