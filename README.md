@@ -12,20 +12,20 @@ Japanese / Korean
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong>Frontend</strong><br /><img src="https://img.shields.io/badge/HTML-263b53?style=flat-square" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-263b53?style=flat-square" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-263b53?style=flat-square" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-263b53?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-263b53?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Vite-263b53?style=flat-square" alt="Vite" /></td>
-    <td width="50%" valign="top"><strong>UI frameworks</strong><br /><img src="https://img.shields.io/badge/Material%20UI-263b53?style=flat-square" alt="Material UI" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-263b53?style=flat-square" alt="Tailwind CSS" /></td>
+    <td width="9999" valign="top"><strong>Frontend</strong><br /><img src="https://img.shields.io/badge/HTML-263b53?style=flat-square" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-263b53?style=flat-square" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-263b53?style=flat-square" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-263b53?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-263b53?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Vite-263b53?style=flat-square" alt="Vite" /></td>
+    <td width="9999" valign="top"><strong>UI frameworks</strong><br /><img src="https://img.shields.io/badge/Material%20UI-263b53?style=flat-square" alt="Material UI" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-263b53?style=flat-square" alt="Tailwind CSS" /></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>Desktop &amp; bots</strong><br /><img src="https://img.shields.io/badge/Node.js-35304f?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Electron-35304f?style=flat-square" alt="Electron" /> <img src="https://img.shields.io/badge/Discord.js-35304f?style=flat-square" alt="Discord.js" /> <img src="https://img.shields.io/badge/Bots-35304f?style=flat-square" alt="Bots" /></td>
-    <td width="50%" valign="top"><strong>Databases</strong><br /><img src="https://img.shields.io/badge/Supabase-25443c?style=flat-square" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-25443c?style=flat-square" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MongoDB-25443c?style=flat-square" alt="MongoDB" /></td>
+    <td width="9999" valign="top"><strong>Desktop &amp; bots</strong><br /><img src="https://img.shields.io/badge/Node.js-35304f?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Electron-35304f?style=flat-square" alt="Electron" /> <img src="https://img.shields.io/badge/Discord.js-35304f?style=flat-square" alt="Discord.js" /> <img src="https://img.shields.io/badge/Bots-35304f?style=flat-square" alt="Bots" /></td>
+    <td width="9999" valign="top"><strong>Databases</strong><br /><img src="https://img.shields.io/badge/Supabase-25443c?style=flat-square" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-25443c?style=flat-square" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MongoDB-25443c?style=flat-square" alt="MongoDB" /></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>Development tools</strong><br /><img src="https://img.shields.io/badge/GitHub-303846?style=flat-square" alt="GitHub" /> <img src="https://img.shields.io/badge/Git-303846?style=flat-square" alt="Git" /> <img src="https://img.shields.io/badge/Visual%20Studio%20Code-303846?style=flat-square" alt="Visual Studio Code" /> <img src="https://img.shields.io/badge/Docker-303846?style=flat-square" alt="Docker" /></td>
-    <td width="50%" valign="top"><strong>Environment</strong><br /><img src="https://img.shields.io/badge/Windows-303846?style=flat-square" alt="Windows" /> <img src="https://img.shields.io/badge/Ubuntu-303846?style=flat-square" alt="Ubuntu" /></td>
+    <td width="9999" valign="top"><strong>Development tools</strong><br /><img src="https://img.shields.io/badge/GitHub-303846?style=flat-square" alt="GitHub" /> <img src="https://img.shields.io/badge/Git-303846?style=flat-square" alt="Git" /> <img src="https://img.shields.io/badge/Visual%20Studio%20Code-303846?style=flat-square" alt="Visual Studio Code" /> <img src="https://img.shields.io/badge/Docker-303846?style=flat-square" alt="Docker" /></td>
+    <td width="9999" valign="top"><strong>Environment</strong><br /><img src="https://img.shields.io/badge/Windows-303846?style=flat-square" alt="Windows" /> <img src="https://img.shields.io/badge/Ubuntu-303846?style=flat-square" alt="Ubuntu" /></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>Other tools</strong><br /><img src="https://img.shields.io/badge/Unity-403548?style=flat-square" alt="Unity" /> <img src="https://img.shields.io/badge/Photoshop-403548?style=flat-square" alt="Photoshop" /> <img src="https://img.shields.io/badge/Notion-403548?style=flat-square" alt="Notion" /> <img src="https://img.shields.io/badge/Postman-403548?style=flat-square" alt="Postman" /></td>
-    <td width="50%" valign="top"></td>
+    <td width="9999" valign="top"><strong>Other tools</strong><br /><img src="https://img.shields.io/badge/Unity-403548?style=flat-square" alt="Unity" /> <img src="https://img.shields.io/badge/Photoshop-403548?style=flat-square" alt="Photoshop" /> <img src="https://img.shields.io/badge/Notion-403548?style=flat-square" alt="Notion" /> <img src="https://img.shields.io/badge/Postman-403548?style=flat-square" alt="Postman" /></td>
+    <td width="9999" valign="top"></td>
   </tr>
 </table>
 
@@ -33,10 +33,10 @@ Japanese / Korean
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="9999" valign="top">
       <a href="https://github.com/Sodanen-Private-Development"><img src="./readme-assets/sodanen-private-development-tile-v2-947504146eb52e01.svg" alt="Sodanen-Private-Development organization — public and private repository counts" width="100%" /></a>
     </td>
-    <td width="50%" valign="top">
+    <td width="9999" valign="top">
       <a href="https://github.com/Sodanen-Archive"><img src="./readme-assets/sodanen-archive-tile-v2-64629b1dd5b095d6.svg" alt="Sodanen-Archive organization — public and private repository counts" width="100%" /></a>
     </td>
   </tr>
